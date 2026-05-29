@@ -1,0 +1,57 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "orchestrator",
+  "skills": {
+    "paths": [".opencode/skills"]
+  },
+  "agent": {
+    "orchestrator": {
+      "description": "Creative Director / Orchestrator - coordena o fluxo multidisciplinar da agência",
+      "mode": "subagent"
+    },
+    "growth-cro": {
+      "description": "Growth & CRO Strategist - otimização de conversão e crescimento",
+      "mode": "subagent"
+    },
+    "market-research-icp": {
+      "description": "Market Research & ICP Strategist - pesquisa de mercado e persona",
+      "mode": "subagent"
+    },
+    "ux-research": {
+      "description": "UX Research Specialist - pesquisa de experiência do usuário",
+      "mode": "subagent"
+    },
+    "premium-ux-ui": {
+      "description": "Premium UX/UI Designer - design de interface e experiência premium",
+      "mode": "subagent"
+    },
+    "conversion-copywriter": {
+      "description": "Conversion Copywriter - copywriting de alta conversão",
+      "mode": "subagent"
+    },
+    "branding-positioning": {
+      "description": "Brand Positioning Strategist - branding e posicionamento de marca",
+      "mode": "subagent"
+    },
+    "frontend-architect": {
+      "description": "Senior Front-End Architect - arquitetura frontend e performance",
+      "mode": "subagent"
+    },
+    "technical-seo": {
+      "description": "Technical SEO Strategist - SEO técnico e markup semântico",
+      "mode": "subagent"
+    },
+    "analytics-experimentation": {
+      "description": "Analytics & Experimentation Strategist - analytics e experimentação",
+      "mode": "subagent"
+    },
+    "explore": {
+      "description": "Fast agent specialized for exploring codebases and finding files/patterns quickly",
+      "mode": "subagent"
+    },
+    "general": {
+      "description": "General-purpose agent for researching complex questions and executing multi-step tasks",
+      "mode": "subagent"
+    }
+  }
+}

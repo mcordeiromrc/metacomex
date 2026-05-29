@@ -1,0 +1,17 @@
+# Vercel Ignore File
+
+# Ignore the source media directory since it contains files over 100MB
+midia/
+public/4608275-uhd_3840_2160_24fps_BACKUP.mp4
+4608275-uhd_3840_2160_24fps_BACKUP.mp4
+
+# Typical ignores
+node_modules/
+.git/
+.next/
+out/
+build/
+dist/
+.env
+.env.*
+.vercel
