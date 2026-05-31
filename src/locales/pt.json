@@ -1,0 +1,135 @@
+{
+  "navigation": {
+    "home": "Início",
+    "services": "Serviços",
+    "about": "Sobre",
+    "advantages": "Vantagens",
+    "contact": "Contato",
+    "contactUs": "Fale Conosco",
+    "requestQuote": "Solicitar Orçamento",
+    "ourServices": "Nossos Serviços",
+    "quickLinks": "Links Rápidos",
+    "ourServicesFooter": "Serviços",
+    "contactFooter": "Contato"
+  },
+  "hero": {
+    "title": "Simplificando o Comércio Exterior do Brasil",
+    "subtitle": "Despachante Aduaneiro especializado em importação e exportação. Oferecemos soluções completas em desembaraço aduaneiro, gestão de documentos e consultoria em comércio internacional.",
+    "ctaPrimary": "Solicitar Orçamento",
+    "ctaSecondary": "Nossos Serviços",
+    "whatsapp": "Fale Conosco"
+  },
+  "services": {
+    "title": "Nossos Serviços",
+    "subtitle": "Oferecemos soluções completas em comércio exterior, desde a liberação de cargas até a gestão de regimes especiais.",
+    "items": {
+      "internationalAdvisory": {
+        "title": "Assessoria Internacional",
+        "description": "Assessoria a pequenas e médias empresas a desenvolver o comércio internacional, desde a abertura de processos até a conclusão das operações de importação e exportação."
+      },
+      "import": {
+        "title": "Importação",
+        "description": "Consulta à legislação aduaneira prévia ao embarque, análise de documentação, registro da DI/Duimp no Siscomex e acompanhamento até a liberação da mercadoria."
+      },
+      "export": {
+        "title": "Exportação",
+        "description": "Emissão de RE (Registro de Exportação), elaboração de documentação de exportação, análise de certificados e acompanhamento de toda a operação até o embarque."
+      },
+      "customsAdvisory": {
+        "title": "Assessoria Aduaneira",
+        "description": "Elaboração de documentos de importação e exportação, consultoria tributária, análise de classificação fiscal e orientação sobre procedimentos aduaneiros."
+      },
+      "radarHabilitation": {
+        "title": "Habilitação no RADAR",
+        "description": "Assessoria completa para habilitação no RADAR (Registro e Acompanhamento da Atuação dos Intervenientes Aduaneiros), incluindo análise de viabilidade e acompanhamento junto à Receita Federal."
+      },
+      "exTariff": {
+        "title": "Ex Tarifário",
+        "description": "Por meio do ex tarifário é possível obter a redução de alíquota do imposto de importação para produtos que não possuem similar nacional, gerando significativa economia tributária."
+      },
+      "freightForwarderRepresentation": {
+        "title": "Representação de Agentes de Carga",
+        "description": "Com parcerias com agentes de cargas internacionais, efetuamos a consolidação e desconsolidação de cargas, otimizando custos e prazos nas operações de comércio exterior."
+      },
+      "originCertificate": {
+        "title": "Certificado de Origem",
+        "description": "Auxiliamos sua empresa em todos os trâmites relativos à obtenção de certificados de origem, facilitando o acesso a benefícios em acordos comerciais internacionais."
+      },
+      "integratedLogistics": {
+        "title": "Logística Integrada",
+        "description": "Oferecemos soluções completas de logística nacional e internacional, incluindo transporte rodoviário, aéreo e marítimo, com acompanhamento em tempo real da sua carga."
+      }
+    }
+  },
+  "about": {
+    "title": "META COMEX Importação e Distribuição",
+    "subtitle": "Sobre Nós",
+    "description1": "A META COMEX é uma empresa especializada em comércio exterior, oferecendo serviços de despacho aduaneiro com excelência e comprometimento. Nossa equipe de profissionais qualificados está pronta para atender todas as necessidades da sua empresa nas operações de importação e exportação.",
+    "description2": "Localizada em Alphaville, Barueri - SP, atuamos em todo o território nacional, proporcionando agilidade e segurança nos processos aduaneiros, sempre em conformidade com a legislação vigente.",
+    "experience": "Experiência",
+    "commitment": "Compromisso",
+    "transparency": "Transparência",
+    "support": "Suporte",
+    "successRate": "100% Comprometidos com seu sucesso"
+  },
+  "advantages": {
+    "title": "Nossas Vantagens",
+    "subtitle": "Por que nos escolher",
+    "description": "Trabalhamos para oferecer o melhor serviço de despacho aduaneiro, com foco em resultados e satisfação do cliente.",
+    "items": {
+      "agility": {
+        "title": "Agilidade",
+        "description": "Processos otimizados para reduzir o tempo de desembaraço"
+      },
+      "security": {
+        "title": "Segurança",
+        "description": "Conformidade total com a legislação aduaneira"
+      },
+      "economy": {
+        "title": "Economia",
+        "description": "Redução de custos com multas e tributos"
+      },
+      "expertise": {
+        "title": "Expertise",
+        "description": "Equipe especializada em comércio exterior"
+      }
+    }
+  },
+  "contact": {
+    "title": "Fale com a META COMEX",
+    "subtitle": "Entre em Contato",
+    "description": "Entre em contato conosco para solicitar um orçamento ou tirar dúvidas sobre nossos serviços. Estamos prontos para ajudar sua empresa a ter sucesso no comércio internacional.",
+    "form": {
+      "name": "Nome",
+      "company": "Empresa",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "serviceType": "Tipo de Serviço",
+      "serviceTypePlaceholder": "Selecione um serviço",
+      "message": "Mensagem",
+      "messagePlaceholder": "Descreva sua necessidade...",
+      "submit": "Enviar Solicitação",
+      "successMessage": "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+      "errorMessage": "Erro ao enviar mensagem. Por favor, tente novamente."
+    },
+    "info": {
+      "address": "Endereço",
+      "email": "E-mail",
+      "phone": "Telefone"
+    },
+    "quoteTitle": "Solicite um Orçamento"
+  },
+  "footer": {
+    "company": "META COMEX",
+    "companySubtitle": "Importação e Distribuição",
+    "description": "Especialistas em comércio exterior, oferecendo soluções completas em despacho aduaneiro para sua empresa.",
+    "quickLinks": "Links Rápidos",
+    "services": "Serviços",
+    "contact": "Contato",
+    "copyright": "© 2024 META COMEX Importação e Distribuição LTDA. Todos os direitos reservados.",
+    "disclaimer": "Despachante Aduaneiro | Comércio Exterior"
+  },
+  "whatsapp": {
+    "ariaLabel": "Fale conosco pelo WhatsApp"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "advantages": "Advantages",
+    "contact": "Contact",
+    "contactUs": "Contact Us",
+    "requestQuote": "Request a Quote",
+    "ourServices": "Our Services",
+    "quickLinks": "Quick Links",
+    "ourServicesFooter": "Our Services",
+    "contactFooter": "Contact"
+  },
+  "hero": {
+    "title": "Simplifying Brazil's Foreign Trade",
+    "subtitle": "Specialized Customs Broker in import and export. We offer complete solutions in customs clearance, document management, and international trade consulting.",
+    "ctaPrimary": "Request a Quote",
+    "ctaSecondary": "Our Services",
+    "whatsapp": "Contact Us"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer complete solutions in foreign trade, from cargo release to special regime management.",
+    "items": {
+      "internationalAdvisory": {
+        "title": "International Advisory",
+        "description": "Advisory for small and medium enterprises to develop international trade, from process opening to completion of import and export operations."
+      },
+      "import": {
+        "title": "Import",
+        "description": "Pre-shipment customs legislation consultation, documentation analysis, DI/Duimp registration in Siscomex, and follow-up until goods release."
+      },
+      "export": {
+        "title": "Export",
+        "description": "Issuance of RE (Export Registration), preparation of export documentation, certificate analysis, and monitoring of the entire operation until shipment."
+      },
+      "customsAdvisory": {
+        "title": "Customs Advisory",
+        "description": "Preparation of import and export documents, tax consultancy, fiscal classification analysis, and guidance on customs procedures."
+      },
+      "radarHabilitation": {
+        "title": "RADAR Registration",
+        "description": "Complete assistance for RADAR registration (Registration and Monitoring of Customs Interventionists), including viability analysis and follow-up with the Federal Revenue."
+      },
+      "exTariff": {
+        "title": "Ex Tariff",
+        "description": "Through the ex tariff, it's possible to obtain a reduction in import tax for products without national equivalent, generating significant tax savings."
+      },
+      "freightForwarderRepresentation": {
+        "title": "Freight Forwarder Representation",
+        "description": "With partnerships with international freight forwarders, we consolidate and deconsolidate cargo, optimizing costs and deadlines in foreign trade operations."
+      },
+      "originCertificate": {
+        "title": "Certificate of Origin",
+        "description": "We assist your company in all procedures related to obtaining certificates of origin, facilitating access to benefits in international trade agreements."
+      },
+      "integratedLogistics": {
+        "title": "Integrated Logistics",
+        "description": "We offer complete national and international logistics solutions, including road, air, and maritime transport, with real-time tracking of your cargo."
+      }
+    }
+  },
+  "about": {
+    "title": "META COMEX Import and Distribution",
+    "subtitle": "About Us",
+    "description1": "META COMEX is a company specialized in foreign trade, offering customs clearance services with excellence and commitment. Our team of qualified professionals is ready to meet all your company's needs in import and export operations.",
+    "description2": "Located in Alphaville, Barueri - SP, we operate throughout the national territory, providing agility and security in customs processes, always in compliance with current legislation.",
+    "experience": "Experience",
+    "commitment": "Commitment",
+    "transparency": "Transparency",
+    "support": "Support",
+    "successRate": "100% Committed to your success"
+  },
+  "advantages": {
+    "title": "Our Advantages",
+    "subtitle": "Why choose us",
+    "description": "We work to offer the best customs clearance service, focusing on results and customer satisfaction.",
+    "items": {
+      "agility": {
+        "title": "Agility",
+        "description": "Optimized processes to reduce customs clearance time"
+      },
+      "security": {
+        "title": "Security",
+        "description": "Total compliance with customs legislation"
+      },
+      "economy": {
+        "title": "Economy",
+        "description": "Cost reduction with fines and taxes"
+      },
+      "expertise": {
+        "title": "Expertise",
+        "description": "Specialized team in foreign trade"
+      }
+    }
+  },
+  "contact": {
+    "title": "Talk to META COMEX",
+    "subtitle": "Get in Touch",
+    "description": "Contact us to request a quote or ask questions about our services. We are ready to help your company succeed in international trade.",
+    "form": {
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "serviceType": "Service Type",
+      "serviceTypePlaceholder": "Select a service",
+      "message": "Message",
+      "messagePlaceholder": "Describe your need...",
+      "submit": "Submit Request",
+      "successMessage": "Message sent successfully! We will contact you soon.",
+      "errorMessage": "Error sending message. Please try again."
+    },
+    "info": {
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "quoteTitle": "Request a Quote"
+  },
+  "footer": {
+    "company": "META COMEX",
+    "companySubtitle": "Import and Distribution",
+    "description": "Specialists in foreign trade, offering complete solutions in customs clearance for your company.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "copyright": "© 2024 META COMEX Import and Distribution LTDA. All rights reserved.",
+    "disclaimer": "Customs Broker | Foreign Trade"
+  },
+  "whatsapp": {
+    "ariaLabel": "Talk to us via WhatsApp"
+  }
+}

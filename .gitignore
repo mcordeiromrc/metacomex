@@ -5,6 +5,7 @@ dist
 .vercel
 .vite
 *.local
+dist.zip
 
 # Environment files
 .env
